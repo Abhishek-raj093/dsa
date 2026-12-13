@@ -1,6 +1,7 @@
 import java.util.*;
 
 class Solution {
+    
     int[] parent, size;
 
     int find(int x) {
