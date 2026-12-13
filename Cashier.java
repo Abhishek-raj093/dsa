@@ -9,7 +9,7 @@ class Cashier {
         this.n = n;
         this.discount = discount;
 
-        for(int i = 0; i < products.length; i++){
+        for (int i = 0; i < products.length; i++) {
             this.productPrices[products[i]] = prices[i];
         }
     }
@@ -17,13 +17,13 @@ class Cashier {
     public double getBill(int[] product, int[] amount) {
         double total = 0;
 
-        for(int i = 0; i < product.length; i++){
+        for (int i = 0; i < product.length; i++) {
             total += productPrices[product[i]] * amount[i];
         }
 
         applyDiscount = customerNumber % n == 0;
 
-        if(applyDiscount){
+        if (applyDiscount) {
             total = total * (100 - discount) / 100.0;
         }
 
