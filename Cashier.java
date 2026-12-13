@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Cashier {
     int n;
     int discount;
