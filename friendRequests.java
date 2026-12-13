@@ -9,10 +9,9 @@ class Solution {
     }
 
     public boolean[] friendRequests(
-        int n,
-        int[][] restrictions,
-        int[][] requests
-    ) {
+            int n,
+            int[][] restrictions,
+            int[][] requests) {
         parent = new int[n];
         size = new int[n];
 
@@ -39,7 +38,7 @@ class Solution {
                 int b = find(r[1]);
 
                 if ((a == u && b == v) ||
-                    (a == v && b == u)) {
+                        (a == v && b == u)) {
                     valid = false;
                     break;
                 }
