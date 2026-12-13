@@ -21,7 +21,6 @@ class Solution {
                 l = m + 1;
             }
         }
-
         return (int) ans;
     }
 
