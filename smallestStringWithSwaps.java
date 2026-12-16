@@ -51,6 +51,7 @@ class Solution {
         for (int i = 0; i < n; i++) {
             int key = find(i);
             List<Character> chars = word_map.get(key);
+            
             res.append(chars.remove(chars.size() - 1));
         }
 
