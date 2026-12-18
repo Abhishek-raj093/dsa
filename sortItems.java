@@ -84,7 +84,6 @@ class Solution {
                 ans[index++] = item;
             }
         }
-
         return ans;
     }
 }
