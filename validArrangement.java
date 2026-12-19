@@ -31,7 +31,7 @@ class Solution {
             } else {
                 stack.pop();
                 if (!stack.isEmpty()) {
-                    ans.add(new int[]{stack.peek(), node});
+                    ans.add(new int[] { stack.peek(), node });
                 }
             }
         }
