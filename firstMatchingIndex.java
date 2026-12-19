@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.*;
 
 class Solution {
     public int firstMatchingIndex(String s) {
