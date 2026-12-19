@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 class Solution {
     public String resultingString(String s) {
         StringBuilder stack = new StringBuilder();
